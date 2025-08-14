@@ -7,6 +7,6 @@ Um bot feito na linguagem Python para envio de mensagens automáticas para núme
 Ao inicializar o programa (main.py) ele abrira uma guia do Chrome com o site do web.whatsapp.com para escanear o QR Code com o seu telefone, após escanear volte ao programa e aperte ENTER (O programa irá te enviar um aviso), com tudo isso feito o programa irá funcionar completamente.
 
 
-# API Usada
+# Framework Usada
 
 Selenium
